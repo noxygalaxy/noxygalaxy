@@ -1,9 +1,9 @@
 {
- "key": "92277083",
+ "key": "ede50448",
  "stars": 34,
  "contributions": 363,
  "repos": 49,
- "followers": 26,
+ "followers": 25,
  "languages": [
   [
    "JavaScript",
@@ -118,9 +118,13 @@
    {
     "c": 0,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -137,7 +141,7 @@
    "url": "https://github.com/cdmtn/CodeMotion",
    "text": "CodeMotion - IDE for web-developers",
    "fork": false,
-   "stars": 81,
+   "stars": 80,
    "language": "JavaScript",
    "topics": [
     "electron",
