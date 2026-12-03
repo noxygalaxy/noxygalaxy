@@ -1,5 +1,5 @@
 {
- "key": "ede50448",
+ "key": "70dcfca",
  "stars": 34,
  "contributions": 363,
  "repos": 49,
@@ -123,10 +123,18 @@
    {
     "c": 0,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
     "today": true
    },
-   null,
-   null,
    null,
    null
   ]
