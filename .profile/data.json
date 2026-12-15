@@ -1,9 +1,9 @@
 {
- "key": "6139cdc",
+ "key": "2e638c9c",
  "stars": 34,
  "contributions": 368,
  "repos": 50,
- "followers": 25,
+ "followers": 24,
  "languages": [
   [
    "JavaScript",
@@ -118,9 +118,13 @@
    {
     "c": 0,
     "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
     "today": true
    },
-   null,
    null,
    null,
    null,
