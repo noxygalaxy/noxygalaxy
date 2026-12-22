@@ -1,9 +1,9 @@
 {
- "key": "f2600ce8",
+ "key": "89e732e8",
  "stars": 35,
  "contributions": 379,
  "repos": 51,
- "followers": 24,
+ "followers": 25,
  "languages": [
   [
    "JavaScript",
@@ -118,9 +118,13 @@
    {
     "c": 0,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -128,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 9
  },
  "pins": [
@@ -137,7 +141,7 @@
    "url": "https://github.com/cdmtn/CodeMotion",
    "text": "CodeMotion - IDE for web-developers",
    "fork": false,
-   "stars": 81,
+   "stars": 80,
    "language": "JavaScript",
    "topics": [
     "electron",
