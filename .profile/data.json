@@ -1,13 +1,21 @@
 {
- "key": "6832b35f",
+ "key": "dc500fcc",
  "stars": 35,
- "contributions": 379,
- "repos": 51,
+ "contributions": 390,
+ "repos": 52,
  "followers": 26,
  "languages": [
   [
    "JavaScript",
    103131
+  ],
+  [
+   "CSS",
+   76091
+  ],
+  [
+   "TypeScript",
+   54570
   ],
   [
    "Python",
@@ -18,20 +26,12 @@
    41209
   ],
   [
-   "CSS",
-   32394
-  ],
-  [
    "Rust",
-   26092
+   37221
   ],
   [
    "HTML",
-   14512
-  ],
-  [
-   "Java",
-   7315
+   14870
   ]
  ],
  "days": [
@@ -131,16 +131,20 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 10,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 2,
   "longest": 9
  },
  "pins": [
@@ -378,6 +382,15 @@
    "fork": false,
    "stars": 1,
    "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "Tintcade",
+   "url": "https://github.com/noxygalaxy/Tintcade",
+   "text": "Manage your games from multiple launchers with ease.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
    "topics": []
   },
   {
