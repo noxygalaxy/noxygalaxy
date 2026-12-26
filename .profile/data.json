@@ -1,7 +1,7 @@
 {
- "key": "dc500fcc",
- "stars": 35,
- "contributions": 390,
+ "key": "6c761f08",
+ "stars": 37,
+ "contributions": 394,
  "repos": 52,
  "followers": 26,
  "languages": [
@@ -11,23 +11,23 @@
   ],
   [
    "CSS",
-   76091
+   83082
   ],
   [
    "TypeScript",
-   54570
+   77510
   ],
   [
    "Python",
    51101
   ],
   [
-   "C++",
-   41209
+   "Rust",
+   47227
   ],
   [
-   "Rust",
-   37221
+   "C++",
+   41209
   ],
   [
    "HTML",
@@ -136,15 +136,19 @@
     "today": false
    },
    {
-    "c": 10,
+    "c": 13,
     "day": 25,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 1,
+    "day": 26,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 9
  },
  "pins": [
@@ -313,6 +317,15 @@
    ]
   },
   {
+   "name": "Tintcade",
+   "url": "https://github.com/noxygalaxy/Tintcade",
+   "text": "Manage your games from multiple launchers with ease.",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
    "name": "steamdeck-testing",
    "url": "https://github.com/noxygalaxy/steamdeck-testing",
    "text": "use it for testing not new steam decks if you buying one! :3",
@@ -382,15 +395,6 @@
    "fork": false,
    "stars": 1,
    "language": "C++",
-   "topics": []
-  },
-  {
-   "name": "Tintcade",
-   "url": "https://github.com/noxygalaxy/Tintcade",
-   "text": "Manage your games from multiple launchers with ease.",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
    "topics": []
   },
   {
