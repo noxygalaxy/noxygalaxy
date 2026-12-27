@@ -1,77 +1,40 @@
 {
- "key": "6c761f08",
+ "key": "ad95b5e7",
  "stars": 37,
- "contributions": 394,
+ "contributions": 407,
  "repos": 52,
  "followers": 26,
  "languages": [
+  [
+   "Dart",
+   547811
+  ],
   [
    "JavaScript",
    103131
   ],
   [
-   "CSS",
-   83082
-  ],
-  [
-   "TypeScript",
-   77510
+   "C++",
+   62928
   ],
   [
    "Python",
    51101
   ],
   [
-   "Rust",
-   47227
+   "CSS",
+   32394
   ],
   [
-   "C++",
-   41209
+   "Rust",
+   26092
   ],
   [
    "HTML",
-   14870
+   14512
   ]
  ],
  "days": [
-  [
-   {
-    "c": 2,
-    "day": 6,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 7,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 8,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 9,
-    "today": false
-   },
-   {
-    "c": 4,
-    "day": 10,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 11,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 12,
-    "today": false
-   }
-  ],
   [
    {
     "c": 0,
@@ -141,14 +104,27 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 4,
     "day": 26,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 10,
+    "day": 27,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 4,
   "longest": 9
  },
  "pins": [
@@ -175,7 +151,7 @@
    "url": "https://github.com/MoonMonet/Translator",
    "text": "A beautiful, minimalist, and smart desktop translator that actually gets out of your way.",
    "fork": false,
-   "stars": 65,
+   "stars": 66,
    "language": "TypeScript",
    "topics": [
     "deepl",
@@ -322,7 +298,7 @@
    "text": "Manage your games from multiple launchers with ease.",
    "fork": false,
    "stars": 2,
-   "language": "TypeScript",
+   "language": "Dart",
    "topics": []
   },
   {
